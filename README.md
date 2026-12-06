@@ -49,7 +49,6 @@ Python-Programming-Tasks/
 ├── 02_Functions_Scope_Arguments/
 ├── 03_Modules_and_Land_Area/
 └── 04_Date_Time_Exception_Handling/
-```
 
 Each folder contains the Python programs for its respective topic, along with supporting files wherever required.
 
